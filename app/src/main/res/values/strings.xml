@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ResourceAndroid</string>
+    <string name="welcome_to_bitcode">Welcome To Bitcode</string>
+    <string name="welcome_android">Welcome To Android</string>
+    <string name="welcome_image">Welcome Image</string>
+
+    <string-array name="Students">
+        <item>Sanskrut</item>
+        <item>Ritesh</item>
+        <item>Shambhavi</item>
+        <item>Karan</item>
+        <item>Shreya</item>
+    </string-array>
+</resources>

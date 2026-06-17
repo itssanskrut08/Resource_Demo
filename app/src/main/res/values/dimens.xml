@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="Width">200dp</dimen>
+    <dimen name="Height">200dp</dimen>
+    <dimen name="CornerRadius">10dp</dimen>
+</resources>

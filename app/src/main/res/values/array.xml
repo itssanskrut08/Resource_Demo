@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="Color_name">
+        <item>Blue</item>
+        <item>White</item>
+        <item>Black</item>
+        <item>Yellow</item>
+    </array>
+</resources>
